@@ -8,4 +8,4 @@ For each integer qge2 we prove finiteness of the ordered q-periodic billiard pol
 
 Paper: [finiteness-of-periodic-trajectories-in-two-classes-of-algebraic-billiards.pdf](finiteness-of-periodic-trajectories-in-two-classes-of-algebraic-billiards.pdf)
 
-DOI: [10.5281/zenodo.25156896](https://doi.org/10.5281/zenodo.25156896)
+DOI: [10.5281/zenodo.25156895](https://doi.org/10.5281/zenodo.25156895)
