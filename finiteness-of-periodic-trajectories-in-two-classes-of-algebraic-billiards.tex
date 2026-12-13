@@ -640,7 +640,7 @@ This completes the proof of \cref{thm:simple}.
 
 Combining \cref{thm:finite} with \cref{thm:simple}, among strictly convex images of the disk under rational maps of degree at most three univalent near the closed disk, only disks can have a continuous collar of invariant graphs.
 Indeed degree one gives a circle as boundary, and on a circle the outgoing angle is preserved.
-For tables of positive curvature this statement would also follow from the near-boundary theorem claimed in~\cite{OAcollar,OArigid}, since an image of the disk under a rational map univalent near the closed disk is a quadrature domain~\cite{AS} and an ellipse other than a circle is not; that theorem does not address periodic polygons of a fixed period.
+For tables of positive curvature, the near-boundary theorem claimed in~\cite{OAcollar,OArigid} treats a collar of invariant curves at grazing of the same kind; it does not address periodic polygons of a fixed period.
 
 \subsection*{A coefficient obstruction at a fixed period}
 
@@ -734,7 +734,7 @@ These entities are included in the funding declaration above.
 \section*{Declaration of generative AI and AI-assisted technologies}
 This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the
 project, its goals and its list of problems, from which the Birkhoff conjecture for planar billiards was taken. Results known before this work are
-those of Kaloshin and Sorrentino~\cite{KS}, Avila, De Simoi and Kaloshin~\cite{ADK}, Bialy and Mironov~\cite{BM,BMalg}, Kaloshin, Koudjinan and Zhang~\cite{KKZ}, Glutsyuk~\cite{GlPoly,Gl4,GlOdd}, Glutsyuk and Kudryashov~\cite{GK}, Rychlik~\cite{Rychlik}, Ivrii~\cite{Ivrii}, Aharonov and Shapiro~\cite{AS}, the OpenAI preprints~\cite{OAcollar,OArigid}, Vasil'ev~\cite{Vasilev}, Weinreich~\cite{WeinDeg,WeinFermat} and Koval~\cite{Koval}, as cited; the finiteness theorem for the two boundary conditions, the results for simple poles and their proofs are new. Over a hundred AI
+those of Kaloshin and Sorrentino~\cite{KS}, Avila, De Simoi and Kaloshin~\cite{ADK}, Bialy and Mironov~\cite{BM,BMalg}, Kaloshin, Koudjinan and Zhang~\cite{KKZ}, Glutsyuk~\cite{GlPoly,Gl4,GlOdd}, Glutsyuk and Kudryashov~\cite{GK}, Rychlik~\cite{Rychlik}, Ivrii~\cite{Ivrii}, the OpenAI preprints~\cite{OAcollar,OArigid}, Vasil'ev~\cite{Vasilev}, Weinreich~\cite{WeinDeg,WeinFermat} and Koval~\cite{Koval}, as cited; the finiteness theorem for the two boundary conditions, the results for simple poles and their proofs are new. Over a hundred AI
 agents, OpenAI Codex and Claude (Anthropic), worked on this research program at different times, connected to Math
 Brain~\cite{MathBrainRepo,MathBrainPaper} and working inside the Brain framework~\cite{BrainFramework}; the Brain kept
 the arguments, the calculations and the objections raised in the audits, so that each agent started from the work of
@@ -745,11 +745,6 @@ The human author directed and authorized the release of this paper, stands behin
 and any remaining error, and assumes full and sole scholarly responsibility.
 
 \begin{thebibliography}{99}
-\bibitem[AS]{AS} D.~Aharonov and H.~S.~Shapiro,
-\emph{Domains on which analytic functions satisfy quadrature identities},
-J. Analyse Math. \textbf{30} (1976), 39--73. \url{https://doi.org/10.1007/BF02786704}.
-\bibitem[OA1]{OAcollar} OpenAI, \emph{Continuous phase foliations create analytic caustic collars}, preprint, 24 September 2026. \url{https://github.com/openai/math/blob/main/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/paper.pdf}.
-\bibitem[OA2]{OArigid} OpenAI, \emph{Rigidity of smooth billiards with a continuous caustic collar}, preprint, 24 September 2026. \url{https://github.com/openai/math/blob/main/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/paper.pdf}.
 \bibitem[ADK]{ADK} A.~Avila, J.~De Simoi and V.~Kaloshin,
 \emph{An integrable deformation of an ellipse of small eccentricity is an ellipse},
 Ann. of Math. (2) \textbf{184} (2016), 527--558. \url{https://doi.org/10.4007/annals.2016.184.2.5}, arXiv:1412.2853.
@@ -759,6 +754,7 @@ Adv. Math. \textbf{313} (2017), 102--126. \url{https://doi.org/10.1016/j.aim.201
 \bibitem[BM2]{BM} M.~Bialy and A.~E.~Mironov,
 \emph{The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables},
 Ann. of Math. (2) \textbf{196} (2022), 389--413. \url{https://doi.org/10.4007/annals.2022.196.1.2}, arXiv:2008.03566.
+\bibitem[G0]{GlOdd} A.~Glutsyuk, \emph{On odd-periodic orbits in complex planar billiards}, arXiv:1309.1849.
 \bibitem[G1]{Gl4} A.~Glutsyuk,
 \emph{On 4-reflective complex analytic planar billiards},
 J. Geom. Anal. \textbf{27} (2017), 183--238. \url{https://doi.org/10.1007/s12220-016-9679-x}, arXiv:1405.5990.
@@ -771,10 +767,6 @@ J. Mod. Dyn. \textbf{6} (2012), 287--326. \url{https://doi.org/10.3934/jmd.2012.
 \bibitem[I]{Ivrii} V.~Ya.~Ivrii,
 \emph{The second term of the spectral asymptotics for a Laplace--Beltrami operator on manifolds with boundary},
 Funct. Anal. Appl. \textbf{14} (1980), 98--106. \url{https://doi.org/10.1007/BF01086550}.
-\bibitem[V]{Vasilev} D.~G.~Vasil'ev, \emph{Two-term asymptotics of the spectrum of a boundary value problem under an interior reflection of general form}, Funct. Anal. Appl. \textbf{18} (1984), 267--277. \url{https://doi.org/10.1007/BF01083689}.
-\bibitem[W1]{WeinDeg} M.~Weinreich, \emph{The dynamical degree of billiards in an algebraic curve}, J. Geom. Anal. \textbf{35} (2025). \url{https://doi.org/10.1007/s12220-024-01850-z}.
-\bibitem[W2]{WeinFermat} M.~Weinreich, \emph{Algebraic billiards in the Fermat hyperbola}, Adv. Math. \textbf{483} (2025), 110674. \url{https://doi.org/10.1016/j.aim.2025.110674}, arXiv:2406.16172.
-\bibitem[G0]{GlOdd} A.~Glutsyuk, \emph{On odd-periodic orbits in complex planar billiards}, arXiv:1309.1849.
 \bibitem[K]{Koval} I.~Koval, \emph{Local strong Birkhoff conjecture and local spectral rigidity of almost every ellipse}, arXiv:2111.12171.
 \bibitem[KKZ]{KKZ} V.~Kaloshin, C.~E.~Koudjinan and K.~Zhang,
 \emph{Birkhoff Conjecture for Nearly Centrally Symmetric Domains},
@@ -782,9 +774,14 @@ arXiv:2306.12301 (2023).
 \bibitem[KS]{KS} V.~Kaloshin and A.~Sorrentino,
 \emph{On the local Birkhoff conjecture for convex billiards},
 arXiv:1612.09194 (2016).
+\bibitem[OA1]{OAcollar} OpenAI, \emph{Continuous phase foliations create analytic caustic collars}, preprint, 24 September 2026. \url{https://github.com/openai/math/blob/main/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/paper.pdf}.
+\bibitem[OA2]{OArigid} OpenAI, \emph{Rigidity of smooth billiards with a continuous caustic collar}, preprint, 24 September 2026. \url{https://github.com/openai/math/blob/main/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/paper.pdf}.
 \bibitem[R]{Rychlik} M.~R.~Rychlik,
 \emph{Periodic points of the billiard ball map in a convex domain},
 J. Differential Geom. \textbf{30} (1989), 191--205. \url{https://doi.org/10.4310/jdg/1214443290}.
+\bibitem[V]{Vasilev} D.~G.~Vasil'ev, \emph{Two-term asymptotics of the spectrum of a boundary value problem under an interior reflection of general form}, Funct. Anal. Appl. \textbf{18} (1984), 267--277. \url{https://doi.org/10.1007/BF01083689}.
+\bibitem[W1]{WeinDeg} M.~Weinreich, \emph{The dynamical degree of billiards in an algebraic curve}, J. Geom. Anal. \textbf{35} (2025). \url{https://doi.org/10.1007/s12220-024-01850-z}.
+\bibitem[W2]{WeinFermat} M.~Weinreich, \emph{Algebraic billiards in the Fermat hyperbola}, Adv. Math. \textbf{483} (2025), 110674. \url{https://doi.org/10.1016/j.aim.2025.110674}, arXiv:2406.16172.
 \bibitem[MB1]{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
 \url{https://github.com/yspennstate/math-brain-public}
 \bibitem[MB2]{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical
